@@ -1,2 +1,3 @@
 ## Análise de cenário
-São Paulo é uma grande metrópole com mais de 12 milhões de pessoas.
+O Brasil é um país que sofre com baixos índices de leitura, são 2,4 livros lidos por ano em média por pessoa. Índice baixo para um país que visa alcançar maior relevância econômica e política no cenário global. Um dos motivos para o brasileiro ler pouco são os altos custos dos livros novos. Alguns clássicos da literatura chegam a custar um pouco mais de R$100,00 o que é quase 10% do salário mínimo atual. 
+Então o presente projeto visa elaborar um app que tem como objetivo fomentar a leitura na cidade de São Paulo através da criação de uma rede virtual de doações de livros para dar a oportunidade de leitura para quem não tem condições financeiras ou não possui o hábito de ler.
