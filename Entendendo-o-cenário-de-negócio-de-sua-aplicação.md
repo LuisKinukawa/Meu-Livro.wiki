@@ -18,3 +18,4 @@ Então o presente projeto visa elaborar um app que tem como objetivo fomentar a 
 4. Busca por livros
 5. Combina com doador para receber o livro
 6. Faz avaliação do doador e do livro
+## Informações de entrada e saída de cada atividade de negócio
